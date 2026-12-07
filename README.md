@@ -50,4 +50,4 @@ I also still build things simply because I want to.
 
 **Office Hours** - a first-hour conversation for founders and operators working through messy product questions.
 
-[Book Office Hours](https://cal.id/amitsharma-product/office-hours)
+[Book Office Hours](https://www.amitsharma.tech/officehours/)
